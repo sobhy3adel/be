@@ -1,0 +1,8 @@
+{
+  "name": "PPT Exam Generator | Grade 4 Science",
+  "description": "Modern Grade 4 Science exam generator with PDF, Word (DOCX), and PowerPoint (PPTX) exports, multi-model shuffling, custom question bank, and teacher branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
